@@ -1,0 +1,5 @@
+streamlit
+docstrange
+pandas
+openpyxl
+pillow

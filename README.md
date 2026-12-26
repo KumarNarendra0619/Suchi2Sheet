@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="assets/logo.png" alt="Suchi2Sheet Logo" width="140" height="140" />
+<img src="assets/web-app-manifest-192x192.png" alt="Suchi2Sheet Logo" width="140" height="140" />
 
 # Suchi2Sheet
 
@@ -73,6 +73,18 @@ Aap PDF, scanned image, DOCX, XLSX, PPTX ya kisi bhi URL se data upload karein �
 
 ## 🖼️ Screenshots
 
+<!--
+  Screenshots add karne ke liye:
+  1. docs/screenshots/ folder banayein
+  2. Ye 4 files upload karein:
+     - home-upload.png
+     - home-url.png
+     - processing.png
+     - result.png
+  3. Neeche wale comment ko hata dein
+-->
+
+<!--
 <div align="center">
 
 ### 🏠 Home Screen
@@ -90,8 +102,9 @@ Aap PDF, scanned image, DOCX, XLSX, PPTX ya kisi bhi URL se data upload karein �
 | *OCR chal raha hai* | *Clean table + download buttons* |
 
 </div>
+-->
 
-> **📸 Screenshots Add Karne Ke Liye:** `docs/screenshots/` folder mein apne tool ke screenshots rakhein — `home-upload.png`, `home-url.png`, `processing.png`, `result.png` naam se.
+> 📸 **Screenshots jaldi aa rahe hain!** Tab tak tool ka live demo dekhne ke liye niche Quick Start follow karein.
 
 ---
 
@@ -110,7 +123,7 @@ Before you begin, make sure you have:
 
 ```bash
 # 1. Repository clone karein
-git clone https://github.com/your-username/Suchi2Sheet.git
+git clone https://github.com/KumarNarendra0619/Suchi2Sheet.git
 cd Suchi2Sheet
 
 # 2. Dependencies install karein
@@ -186,7 +199,7 @@ Browser automatically khul jayega: **`http://localhost:8501`** 🎉
 - **📄 One Page at a Time:** Pehle 1 page par test karein, phir poora document
 - **🔍 Verify Data:** OCR mein 100% accuracy nahi hoti — download se pehle preview check karein
 - **⚡ Cloud Mode:** Fastest hai, par sensitive data ke liye local GPU mode use karein
-- **🎨 Custom Logo:** `assets/logo.png` rakhein (512×512px recommended)
+- **🎨 Custom Logo:** `assets/web-app-manifest-192x192.png` rakhein (ya apna logo `assets/` folder mein)
 
 ---
 
@@ -218,15 +231,15 @@ Suchi2Sheet/
 ├── 📄 LICENSE                   # MIT License
 │
 ├── 📁 assets/                   # Static assets
-│   ├── 🖼️ logo.png              # Custom logo (PNG/JPG/SVG/ICO)
-│   └── 🖼️ logo.ico              # EXE icon (optional)
+│   ├── 🖼️ Logo3D.png            # Main 3D logo
+│   ├── 🖼️ web-app-manifest-192x192.png  # README logo (used above)
+│   ├── 🖼️ logo.svg              # Vector logo
+│   ├── 🖼️ logo-96x96.png        # Small logo
+│   ├── 🖼️ favicon-Logo.png      # Favicon
+│   └── 🖼️ logo.ico              # EXE icon
 │
-├── 📁 docs/                     # Documentation
-│   └── 📁 screenshots/          # App screenshots
-│       ├── home-upload.png
-│       ├── home-url.png
-│       ├── processing.png
-│       └── result.png
+├── 📁 docs/                     # Documentation (optional)
+│   └── 📁 screenshots/          # App screenshots (jab upload karein)
 │
 └── 📁 dist/                     # Build output (EXE, when built)
     └── Suchi2Sheet.exe          # Standalone desktop app
@@ -399,13 +412,12 @@ Special thanks to:
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username/Suchi2Sheet)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/your-handle)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KumarNarendra0619/Suchi2Sheet)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
 **Questions? Suggestions? Bugs?**
 
-[Open an Issue](https://github.com/your-username/Suchi2Sheet/issues/new) · [Start a Discussion](https://github.com/your-username/Suchi2Sheet/discussions)
+[Open an Issue](https://github.com/KumarNarendra0619/Suchi2Sheet/issues/new) · [Start a Discussion](https://github.com/KumarNarendra0619/Suchi2Sheet/discussions)
 
 </div>
 
@@ -416,8 +428,6 @@ Special thanks to:
 ### ⭐ Agar Suchi2Sheet pasand aaya to star zaroor dein!
 
 **Har star is tool ko aur log tak pahunchata hai**
-
-[![Star History Chart](https://api.star-history.com/svg?repos=your-username/Suchi2Sheet&type=Date)](https://star-history.com/#your-username/Suchi2Sheet&Date)
 
 ---
 
